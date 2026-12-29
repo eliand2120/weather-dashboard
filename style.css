@@ -27,6 +27,7 @@ body {
     background-color: var(--bg);
     margin: 0;
     padding: 0;
+    font-family: 'Times New Roman', Times, serif;
 }
 
 
@@ -40,6 +41,7 @@ header {
   justify-content: space-between;
   padding: 0 4%;
   border-bottom: 1px solid var(--border);
+  
   
   
 }
@@ -105,6 +107,7 @@ main {
 
 #clima_actual {
   display: flex;
+  width: 80svw;
   justify-content: center;
   height: fit-content;
   align-items: center;
@@ -113,12 +116,178 @@ main {
   padding: 5px;
   background-color: var(--surface-alt);
   border-radius: var(--radius-card);
+  border: 1px solid var(--border);
 }
 
 
 .buscador {
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--border);
+  padding: 0 2%;
 }
+
+
+.buscador_ciudades {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+#input_nombre-ciudad{
+  width: 50%;
+  display: none;
+}
+
+
+#buscar-ciudad{
+  background: transparent;
+  border: none;
+}
+
+#btn_revelar-buscador{
+  background: none;
+  border: 1px solid var(--surface-alt);
+  transition: var(--transition-fast);
+ 
+}
+
+
+#btn_revelar-buscador:active{
+  color: var(--accent-hover);
+}
+
+
+
+
+.info-adicional-clima {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+}
+
+
+.grafico_clima {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.grafico_clima h2 {
+  margin: 20px 0 5px 0;
+
+}
+
+.img_grafico-clima-container {
+  width: 50svw;
+  height: 20svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ 
+  box-sizing:content-box;
+  margin-bottom: 2svh;
+  gap: 10px;
+}
+
+.img_grafico-clima-container img{
+  width: 80%;
+  
+}
+
+
+.info-adicional-clima div {
+  border-right: 1px solid var(--accent-hover);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  margin-bottom: 1svw;
+}
+
+
+#cambiar_configuracion {
+  padding: 6px 5rem;
+  border: 1px solid var(--border);
+  background-color: var(--accent);
+  color: var(--bg);
+  border-radius: 5px;
+}
+
+#cambiar_configuracion:active {
+  background-color: var(--accent-hover);
+  
+}
+
+
+/*carrusel, clima-dia*/
+
+
+.linea_tiempo-container {
+    width: 80svw;
+  min-height:  15svh;
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card );
+  display: flex;
+  margin-top: 10px;
+  padding: 10px;
+  position: relative;
+}
+
+
+#mostrar_horas {
+  width: 40px;
+  height: 40px;
+  background: none;
+  padding: 0;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background-color: var(--accent);
+  color: var(--bg);
+  position: absolute;
+  bottom: 2.6rem;
+  left: 20.6rem;
+  transition: var(--transition-fast);
+
+  
+  
+}
+
+#mostrar_horas:active {
+  background-color: var(--accent-hover);
+}
+
+
+
+.contenedor_clima-7-dias {
+  display: flex;
+  margin-top: 10px;
+  flex-direction: column;
+  height: fit-content;
+  width: 80svw;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+}
+
+
+.dia_clima {
+  width: 100%;
+  height: 7svh;
+  background-color: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  text-wrap: wrap;
+  display: flex;
+  align-items: center;
+}
+

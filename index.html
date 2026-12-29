@@ -29,41 +29,52 @@
         <section id="clima_actual">
             <div class="buscador">
             <h3 class="nombre_ciudad">Santo Domingo</h3>
-            <div class="buscador_ciudades"><input type="text" name="" id="input_nombre-ciudad">
+            <div class="buscador_ciudades">
+                <button id="btn_revelar-buscador">Buscar Ciudad</button>
+                <input type="text" name="" id="input_nombre-ciudad">
                 <button id="buscar-ciudad" aria-label="Buscar Ciudad">
                     <span class="material-symbols-outlined">search</span>
                 </button>
             </div>
             </div>
-            <div class="grafico_clima"><h3 class="grados_clima">24*</h3>
-                <div class="img_grafico-clima-container"><img src="public/imgs/nublado.png" alt="Representacion Clima"></div>
+            <div class="grafico_clima"><h2 class="grados_clima">24°</h2>
+                <div class="img_grafico-clima-container"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-day-rain.svg" alt="Representacion Clima"></div>
             </div>
 
 
             <div class="info-adicional-clima">
                 <div id="velocidad_viento"><span class="material-symbols-outlined">air</span> 24k/m</div>
                 <div id="porcentaje_precipitaciones"><span class="material-symbols-outlined">water_drop</span>30%</div>
-                <div id="sensacion_terminca"><span class="material-symbols-outlined">thermostat</span>30*</div>
+                <div id="sensacion_terminca"><span class="material-symbols-outlined">thermostat</span>30°</div>
             </div>
         </section>
         <button id="cambiar_configuracion">Cambiar Unidades</button>
 
-        <section class="carrusel_container"><div class="carrusel">
-            <div class="slide"><h3 class="hora_clima">7:00pm</h3>><div class="item_carrusel-img"><img src="" alt="representacion clima"></div><p class="temperatura_tarjeta-carrusel">30* - caluroso</p></div>
-            <div class="slide"><h3 class="hora_clima">12:00pm</h3><div class="item_carrusel-img"><img src="" alt="representacion clima"><p class="temperatura_tarjeta-carrusel">30* - caluroso</p></div>
-            <div class="slide"><h3 class="hora_clima">5:00pm</h3><div class="item_carrusel-img"><img src="" alt="representacion clima"><p class="temperatura_tarjeta-carrusel">30* - caluroso</p></div>
-        </div></section>
+        <section class="linea_tiempo-container">
+            <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/smoke.svg" alt=""></span><strong>28°</strong></div>
+              <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/fog-day.svg" alt=""></span><strong>28°</strong></div>
+                <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-night-fog.svg" alt=""></span><strong>28°</strong></div>
+                  <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/mostly-clear-night-rain.svg" alt=""></span><strong>28°</strong></div>
+                   <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/smoke.svg" alt=""></span><strong>28°</strong></div>
+              <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/fog-day.svg" alt=""></span><strong>28°</strong></div>
+                <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-night-fog.svg" alt=""></span><strong>28°</strong></div>
+                  <div class="hour-item"><span>7:00 PM</span><span><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/mostly-clear-night-rain.svg" alt=""></span><strong>28°</strong></div>
+
+            <button id="mostrar_horas"><span class="material-symbols-outlined">arrow_right_alt</span></button>
+                
+        </section>
 
 
         <section class="contenedor_clima-7-dias">
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
-            <div class="dia_clima"><div class="img_descripcion-clima-container"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div></div>
+            <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+             <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+              <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+               <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+                <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+                 <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+                  <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+            
         </section>
     </main>
 </body>
-</html>style.css
+</html>
