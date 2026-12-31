@@ -32,8 +32,8 @@ Este repo no busca competir con una app comercial del clima. Es un proyecto prá
 - **Separación de responsabilidades:** `petitions.js` maneja red, `ui.js` el renderizado del DOM y utilidades las conversiones.
 
 ## Próximos pasos
-- [ ] Estructura semántica en `index.html`
-- [ ] Estilos base *mobile-first* en `styles/`
+- [x] Estructura semántica en `index.html`
+- [x] Estilos base *mobile-first* en `styles/`
 - [ ] Peticiones a Open-Meteo API (`petitions.js`)
 - [ ] Persistencia en `localStorage` y botón Deshacer
 - [ ] Estado offline / `stale` y Service Worker
