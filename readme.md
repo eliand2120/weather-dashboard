@@ -41,3 +41,7 @@ Este repo no busca competir con una app comercial del clima. Es un proyecto prá
 
 
 ## Notas del proceso
+
+-Hoy 01/01/2027, he avanzado mucho, hice peticiones a la API de Open Meteo, entre ellas, peticion del clima, conbinandola junto con la geolocalizacion del navegador, con el fin de que la web busque el clima donde esta ubicado el usuario.
+He tenido inconvenientes con el buscador de ciudades. 
+
