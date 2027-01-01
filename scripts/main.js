@@ -1,7 +1,10 @@
-import { abrirMenu } from "./ui.js";
+import { abrirMenu, mostrarDatosClima } from "./ui.js";
 import { mostrarBuscador } from "./ui.js";
-import { obtenerCLimaPorCoordenada } from "./petitions.js";
+import { obtenerClimaPorCoordenada } from "./petitions.js";
 import { ubicacionUsuario } from "./utils/utils.js";
+import { limpiarNombreCiudad } from "./utils/utils.js";
+import { ubicacionCiudades } from "./petitions.js";
+import { renderizarBuscador } from "./ui.js";
 
 
 
@@ -17,8 +20,25 @@ const cargarUbicacion = async ()=>{
     longitude = data.longitude;
 }
 
-cargarUbicacion()
+await cargarUbicacion()
+
+const cargarDatosClima = async (latitude,longitude)=>{
+    const data = await obtenerClimaPorCoordenada(latitude,longitude);
+    const ciudad = limpiarNombreCiudad(data.timezone) ;
+    const gradosClima = data.current.temperature_2m;
+    const humedad = data.current.relative_humidity_2m;
+    const velocidadViento = data.current.wind_speed_10m;
+    const sensacionTermica = data?.current?.apparent_temperature;
+     console.log(ciudad,gradosClima,humedad,velocidadViento,sensacionTermica)
+    mostrarDatosClima(ciudad,gradosClima,humedad,velocidadViento,sensacionTermica)
+   
+   
+    
+}
 
 
-obtenerCLimaPorCoordenada(latitude,longitude)
+renderizarBuscador()
 
+
+
+cargarDatosClima(latitude,longitude)

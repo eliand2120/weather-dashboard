@@ -18,3 +18,13 @@ export const ubicacionUsuario = ()=>{
         )
     })
 }
+
+export const limpiarNombreCiudad = (nombre)=>{
+    
+
+    return nombre
+    .split("/")
+    .at(-1)
+    .replace("_"," ")
+    .trim();
+}

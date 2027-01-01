@@ -1,4 +1,5 @@
 
+
 export const abrirMenu = ()=>{
     let btnMenu = document.querySelector(".btn_menu");
     let containerMenu = document.querySelector(".container_nav-links");
@@ -54,5 +55,24 @@ export const mostrarBuscador = ()=>{
 
     })
 }
+
+
+export const mostrarDatosClima = (nombreCiudad,temperatura,humedad,viento,sensTermica)=>{
+
+    const ciudad = document.querySelector(".nombre_ciudad");
+    const gradosClima = document.querySelector(".grados_clima")
+    const velocidadViento = document.querySelector("#velocidad_viento")
+    const porcentajePrecipitaciones = document.querySelector("#porcentaje_precipitaciones")
+    const sensacionTermica = document.querySelector("#sensacion_termica")
+    gradosClima.textContent = `${temperatura}C°`;
+    ciudad.textContent = `${nombreCiudad}`;
+    velocidadViento.textContent = `${viento}K/H`;
+    porcentajePrecipitaciones.textContent = `${humedad}%`
+    sensacionTermica.textContent = `${sensTermica}`
+
+}
+
+
+
 
 
