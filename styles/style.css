@@ -17,6 +17,7 @@
 
 * {
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
   
 }
 
@@ -79,7 +80,12 @@ header {
 .btn_menu {
   background: none;
   border: none;
+  border-radius: 3px;
   
+}
+
+.btn_menu:active{
+  background-color: var(--accent);
 }
 
 .container_nav-links {
@@ -90,8 +96,13 @@ header {
   z-index: 10;
   bottom: 5px;
   right: 0;
-  display: none;
+  
  
+}
+
+
+.oculto {
+  display: none !important;
 }
 
 
@@ -130,6 +141,59 @@ main {
 }
 
 
+.opciones_buscador {
+  background-color: var(--surface);
+  height: 20svh;
+  width: 100%;
+  border: 1px solid var(--surface);
+  border-radius: var(--radius-card);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: start;
+  gap: 5px;
+}
+
+
+#ver_clima-ciudad {
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 4px;
+  cursor: pointer;
+}
+
+#ver_clima-ciudad:active {
+  background-color: var(--surface-alt);
+}
+
+#guardar_ciudad {
+  background: none;
+  background-color: var(--accent);
+  color: #fff;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  padding: 4px;
+  cursor: pointer;
+
+}
+
+#guardar_ciudad:active {
+  background-color: var(--accent-hover);
+}
+
+.ubicacion_buscador {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 5svh;
+  gap: 8px;
+  padding: 5px;
+  border-bottom: 1px solid var(--surface-alt);
+}
+
 .buscador_ciudades {
   width: 50%;
   display: flex;
@@ -138,15 +202,26 @@ main {
 }
 
 
+.expandir {
+  width: 100%;
+}
+
+
 #input_nombre-ciudad{
-  width: 50%;
-  display: none;
+  width: 95%;
+  padding: 8px 32px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  margin-bottom: 5px;
+  outline: none;
+ 
 }
 
 
 #buscar-ciudad{
   background: transparent;
   border: none;
+  cursor: pointer;
 }
 
 #btn_revelar-buscador{
@@ -214,7 +289,7 @@ main {
 
 
 #cambiar_configuracion {
-  padding: 6px 5rem;
+  padding: 10px 7rem;
   border: 1px solid var(--border);
   background-color: var(--accent);
   color: var(--bg);
@@ -272,10 +347,10 @@ main {
   margin-top: 10px;
   flex-direction: column;
   height: fit-content;
-  width: 80svw;
+  width: 85svw;
   align-items: center;
   justify-content: center;
-  gap: 5px;
+  gap: 8px;
   padding: 10px;
 }
 
@@ -289,5 +364,32 @@ main {
   text-wrap: wrap;
   display: flex;
   align-items: center;
+  justify-content: space-around;
+  padding: 10px;
+  gap: 5px;
 }
 
+
+.dia_clima img{
+  width: 15%;
+}
+
+
+
+/*footer*/
+
+footer {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--surface-alt);
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+.footer-credits a{
+  text-decoration: none;
+  color: var(--accent);
+}

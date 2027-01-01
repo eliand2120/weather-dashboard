@@ -6,7 +6,7 @@
     <title>App del Clima</title>
     <link rel="icon" href="public/imgs/weather.png">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/styles/style.css">
 </head>
 <body>
     <header>
@@ -17,7 +17,7 @@
             <h1 class="title_logo">App del Clima</h1>
         </div>
         <nav><button href="#" class="btn_menu"> <span class="material-symbols-outlined">menu</span></button>
-           <div class="container_nav-links"><ul class="list_nav-links">
+           <div class="container_nav-links oculto"><ul class="list_nav-links">
             <li class="list_item-nav-links"><a href="#" class="nav_link material-symbols-outlined">partly_cloudy_day</a></li>
             <li class="list_item-nav-links"><a href="#" class="nav_link material-symbols-outlined">location_on</a></li>
             <li class="list_item-nav-links"><a href="#" class="nav_link material-symbols-outlined">tune</a></li>
@@ -31,12 +31,18 @@
             <h3 class="nombre_ciudad">Santo Domingo</h3>
             <div class="buscador_ciudades">
                 <button id="btn_revelar-buscador">Buscar Ciudad</button>
-                <input type="text" name="" id="input_nombre-ciudad">
+                <input type="text" name="" id="input_nombre-ciudad" class="oculto" placeholder="Busca el Clima de Una Ciudad" aria-label="input buscador de ciudades">
                 <button id="buscar-ciudad" aria-label="Buscar Ciudad">
                     <span class="material-symbols-outlined">search</span>
                 </button>
+                
             </div>
+           
             </div>
+             <div class="opciones_buscador oculto"><div class="ubicacion_buscador"><span class="material-symbols-outlined">location_on</span> <h4>Santo Domingo</h4><button id="ver_clima-ciudad">Ver Clima</button><button id="guardar_ciudad">Guardar</button></div>
+            <div class="ubicacion_buscador"><span class="material-symbols-outlined">location_on</span> <h4>Santo Domingo</h4><button id="ver_clima-ciudad">Ver Clima</button><button id="guardar_ciudad">Guardar</button></div>
+        <div class="ubicacion_buscador"><span class="material-symbols-outlined">location_on</span> <h4>Santo Domingo</h4><button id="ver_clima-ciudad">Ver Clima</button><button id="guardar_ciudad">Guardar</button></div></div>
+        
             <div class="grafico_clima"><h2 class="grados_clima">24°</h2>
                 <div class="img_grafico-clima-container"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/partly-cloudy-day-rain.svg" alt="Representacion Clima"></div>
             </div>
@@ -66,15 +72,29 @@
 
 
         <section class="contenedor_clima-7-dias">
-            <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-             <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-              <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-               <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-                <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-                 <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
-                  <div class="dia_clima"><img src="" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28*</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+            <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/smoke.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+             <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/fog-day.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+              <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/fog-day.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+               <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/smoke.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+             <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/fog-day.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+              <div class="dia_clima"><img src="https://cdn.meteocons.com/3.0.0-next.10/svg/fill/smoke.svg" alt="Estado clima - dia de hoy"><h3 class="grados_clima-7dias">28°</h3><p id="fecha_7dias">Domingo, 1 sep</p></div>
+             
             
         </section>
     </main>
+
+    <footer class="weather-footer">
+  <div class="footer-content">
+    <p class="footer-brand">
+      &copy; <span id="current-year">2026</span> <strong>App del Clima</strong> &bull; Hecho por eliand2120
+    </p>
+    <p class="footer-credits">
+      Datos meteorológicos proporcionados por 
+      <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+    </p>
+  </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script type="module" src="scripts/main.js"></script>
 </body>
 </html>
