@@ -42,6 +42,10 @@ Este repo no busca competir con una app comercial del clima. Es un proyecto prá
 
 ## Notas del proceso
 
--Hoy 01/01/2027, he avanzado mucho, hice peticiones a la API de Open Meteo, entre ellas, peticion del clima, conbinandola junto con la geolocalizacion del navegador, con el fin de que la web busque el clima donde esta ubicado el usuario.
-He tenido inconvenientes con el buscador de ciudades. 
+## Notas del proceso
+
+- **01/01/2027:** Avancé con las peticiones a Open-Meteo (clima por coordenadas) combinadas con geolocalización del navegador para mostrar el clima de la ubicación actual. Quedó pendiente resolver el buscador de ciudades con *debounce* (`350 ms` con `clearTimeout`/`setTimeout`) y el flujo asíncrono (`renderizarBuscador` / `ubicacionCiudades`).
+- **Manejo de datos en JS:** Un `addEventListener` no devuelve resultados con `return`; conviene leerlos en un callback (`onResultados`) o actualizar una variable fuera del listener usando `datos?.results ?? []` (`?.` para evitar errores si es `null`/`undefined` y `??` para caer en `[]`).
+- **Módulos y limpieza:** Mantener imports con extensión `.js` en ES Modules del navegador y quitar `async` de funciones que no usan `await`.
+- **Commits en Git:** Hacer commits cortos y de un solo tema (sin bitácora personal en el título), dejando espacio tras `-m` (`git commit -m "..."`) y subiendo con `git push origin main`.
 
